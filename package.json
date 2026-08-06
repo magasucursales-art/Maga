@@ -1,0 +1,9 @@
+{
+  "name": "compras-app-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guardado centralizado en la nube (Netlify Blobs) para la app de Compras/Auditoria",
+  "dependencies": {
+    "@netlify/blobs": "^10.0.0"
+  }
+}
